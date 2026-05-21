@@ -1,0 +1,18 @@
+# 成员仓库根目录放一份这个文件，名字就叫 project.yaml
+# 字段说明见下方注释，可选字段留空或删掉都行
+
+name: CET-6 翻译批改 Skill             # 必填
+authors: [2903537389]                  # 必填
+category: LLM                          # 必填：LLM / CV / Agent / Tool / Other
+tags: [CET6, 翻译, 批改, 英语六级]      # 可选
+status: in-progress                    # in-progress / done / archived
+updated: 2026-05-21                    # YYYY-MM-DD
+summary: 大学英语六级翻译AI批改行为准则，含100分制评分体系、逐句精批流程、中英翻译思维提升指南和十年真题语料库 | CET-6 translation grading skill with 100-point rubric, sentence-level analysis, Chinese→English translation tips, and 2020-2025 exam corpus  # 必填
+
+cover: assets/cover.png               # 可选，相对仓库路径或完整 URL
+demo: https://...                      # 可选
+readme: README.md                      # 可选，详情页拉哪个文件，默认 README.md
+
+links:                                 # 可选
+  paper: https://...
+  video: https://...
